@@ -26,6 +26,12 @@
 
 - 介绍：Pictory专注于将长篇文本内容智能转化为短视频，只需粘贴博客文章或脚本，AI即可自动匹配相关视觉素材并生成完整视频。平台具备强大的高光提取功能，可从长视频中自动识别关键片段制作精彩集锦。提供多口音的自然AI配音，帮助内容营销团队高效实现内容再利用，将单篇文章同时转化为YouTube视频、社交媒体片段和邮件营销素材。
 
+**videos.social**
+
+- 网址：[videos.social](https://videos.social/?utm_source=txxfbdil-ai-video-maker&utm_medium=directory&utm_campaign=listing-wave-d)
+
+- 介绍：videos.social 把博客、PDF 和提示词转成可编辑的无脸视频。输入长文即可生成脚本、分镜和配音，而不是一次锁定的重生成。起步免费 1 次渲染，积分包从 $10 起，1 积分 = 1 次渲染，适合先验证成片再购买。
+
 **Synthesia**
 
 <img width="3770" height="1354" alt="image" src="https://github.com/user-attachments/assets/21d501f7-1242-4e6c-976e-593722bc5bee" />
